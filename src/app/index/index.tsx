@@ -17,7 +17,13 @@ export default function Index() {
         </TouchableOpacity>
       </View>
 
-      <Category />
+      <View style={styles.itens}>
+        <Category name="Projeto" icon="code" isSelected />
+        <Category name="Site" icon="language" isSelected={false} />
+        <Category name="Video" icon="movie" isSelected={false} />
+        <Category name="Imagens" icon="image" isSelected={false} />
+        <Category name="Imagens" icon="image" isSelected={false} />
+      </View>
     </View>
   );
 }

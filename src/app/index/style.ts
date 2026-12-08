@@ -24,4 +24,11 @@ export const styles = StyleSheet.create({
     height: 32,
     width: 38,
   },
+
+  itens: {
+    flexDirection: "row",
+    gap: 14,
+    paddingHorizontal: 24,
+    paddingTop: 35,
+  },
 });

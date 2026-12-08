@@ -9,7 +9,7 @@ export const styles = StyleSheet.create({
   },
   name: {
     fontSize: 16,
-    fontWeight: "bold",
+    fontWeight: "regular",
     color: colors.gray[400],
   },
 });
