@@ -1,11 +1,12 @@
-import { Text, View } from "react-native";
+import { Image, View } from "react-native";
 import { styles } from "./style";
 
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Hello</Text>
-      <Text style={styles.title}>world</Text>
+      <View style={styles.header}>
+        <Image source={require("@/assets/logo.png")} style={styles.logo} />
+      </View>
     </View>
   );
 }
