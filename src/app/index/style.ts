@@ -27,7 +27,7 @@ export const styles = StyleSheet.create({
 
   itens: {
     flexDirection: "row",
-    gap: 14,
+    gap: 20,
     paddingHorizontal: 24,
     paddingTop: 35,
   },
