@@ -1,4 +1,11 @@
-import { FlatList, Image, TouchableOpacity, View } from "react-native";
+import {
+  FlatList,
+  Image,
+  Modal,
+  Text,
+  TouchableOpacity,
+  View,
+} from "react-native";
 import { styles } from "./style";
 
 import { MaterialIcons } from "@expo/vector-icons";
@@ -29,7 +36,29 @@ export default function Index() {
             onDetails={() => console.log("clicou.. e abriu!")}
           />
         )}
+        style={styles.links}
+        contentContainerStyle={styles.linksContent}
+        showsVerticalScrollIndicator={false}
       />
+
+      <Modal transparent visible={true}>
+        <View style={styles.modal}>
+          <View style={styles.modalContent}>
+            <View style={styles.modalHeader}>
+              <Text style={styles.modalCategory}>Curso</Text>
+              <TouchableOpacity>
+                <MaterialIcons
+                  name="close"
+                  size={17}
+                  color={colors.gray[400]}
+                ></MaterialIcons>
+              </TouchableOpacity>
+            </View>
+            <Text style={styles.modalLinkName}>Rockeatseat</Text>
+            <Text style={styles.modalUrl}>https://youtube.com</Text>
+          </View>
+        </View>
+      </Modal>
     </View>
   );
 }

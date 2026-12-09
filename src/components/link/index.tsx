@@ -23,8 +23,12 @@ export function Link({ name, url, onDetails }: Props) {
         </Text>
       </View>
 
+      <TouchableOpacity>
+        <MaterialIcons name="share" color={colors.gray[400]} size={17} />
+      </TouchableOpacity>
+
       <TouchableOpacity onPress={onDetails}>
-        <MaterialIcons name="more-horiz" color={colors.gray[400]} size={20} />
+        <MaterialIcons name="more-horiz" color={colors.gray[400]} size={17} />
       </TouchableOpacity>
     </View>
   );

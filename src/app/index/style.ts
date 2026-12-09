@@ -29,6 +29,50 @@ export const styles = StyleSheet.create({
     flexDirection: "row",
     gap: 20,
     paddingHorizontal: 24,
-    paddingTop: 35,
+    paddingTop: 40,
+  },
+  links: {
+    borderTopWidth: 1,
+    borderTopColor: colors.gray[600],
+  },
+  linksContent: {
+    gap: 20,
+    padding: 10,
+  },
+  modal: {
+    flex: 1,
+    justifyContent: "flex-end",
+  },
+  modalContent: {
+    backgroundColor: colors.gray[900],
+    borderTopWidth: 1,
+    borderTopColor: colors.gray[800],
+    padding: 25,
+    borderTopLeftRadius: 20,
+    borderTopRightRadius: 20,
+  },
+  modalHeader: {
+    flexDirection: "row",
+    width: "100%",
+    alignItems: "center",
+    marginBottom: 32,
+    justifyContent: "space-between",
+  },
+  modalCategory: {
+    fontWeight: 500,
+    color: colors.gray[400],
+  },
+  modalLinkName: {
+    fontSize: 16,
+    color: colors.gray[200],
+  },
+  modalUrl: {
+    fontSize: 14,
+    color: colors.gray[400],
+    backgroundColor: colors.gray[950],
+    paddingVertical: 12,
+    paddingHorizontal: 5,
+    borderRadius: 10,
+    marginTop: 5,
   },
 });
