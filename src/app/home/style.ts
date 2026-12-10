@@ -69,10 +69,16 @@ export const styles = StyleSheet.create({
   modalUrl: {
     fontSize: 14,
     color: colors.gray[400],
-    backgroundColor: colors.gray[950],
-    paddingVertical: 12,
-    paddingHorizontal: 5,
     borderRadius: 10,
     marginTop: 5,
+  },
+  option: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginTop: 20,
+    justifyContent: "space-between",
+    borderTopWidth: 1,
+    borderTopColor: colors.gray[800],
+    paddingVertical: 14,
   },
 });
