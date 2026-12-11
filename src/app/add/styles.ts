@@ -14,10 +14,15 @@ export const styles = StyleSheet.create({
   },
   title: {
     color: colors.gray[200],
-    fontSize: 24,
+    fontSize: 20,
     fontWeight: "600",
   },
   label: {
     color: colors.gray[400],
+    paddingHorizontal: 24,
+  },
+  form: {
+    padding: 24,
+    gap: 15,
   },
 });

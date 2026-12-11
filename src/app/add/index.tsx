@@ -3,11 +3,13 @@ import { MaterialIcons } from "@expo/vector-icons";
 import { Text, TouchableOpacity, View } from "react-native";
 import { styles } from "./styles";
 
+import { Categories } from "@/components/categories";
+import { Input } from "@/components/input";
 import { router } from "expo-router";
 
 export default function Add() {
   function goBack() {
-    router.back();
+    router.navigate("/home");
   }
 
   return (
@@ -20,6 +22,12 @@ export default function Add() {
         <Text style={styles.title}>Novo</Text>
       </View>
       <Text style={styles.label}>Selecione uma categoria</Text>
+      <Categories />
+
+      <View style={styles.form}>
+        <Input placeholder="Nome" />
+        <Input placeholder="url" />
+      </View>
     </View>
   );
 }
